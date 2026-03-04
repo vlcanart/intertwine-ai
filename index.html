@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Deliverables | Intertwine Interactive</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #0f1117;
+    color: #e8e2d6;
+    min-height: 100vh;
+  }
+  header {
+    padding: 3rem 2rem 2rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  header .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+  header .brand .logo-mark {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg, #5EC4B6, #3a9b8f);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 1rem; color: #0f1117;
+  }
+  header h1 { font-size: 1.5rem; font-weight: 600; color: #f2efe9; letter-spacing: -0.02em; }
+  header p { color: #8a8780; font-size: 0.9rem; margin-top: 0.25rem; }
+  .divider { max-width: 960px; margin: 0 auto; padding: 0 2rem; }
+  .divider hr { border: none; border-top: 1px solid #1e2028; }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem; }
+  .section { margin-bottom: 2.5rem; }
+  .section h2 {
+    font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.1em; color: #5EC4B6; margin-bottom: 1rem;
+  }
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    background: #16181f; border: 1px solid #1e2028; border-radius: 10px;
+    padding: 1.25rem 1.5rem; text-decoration: none; color: inherit;
+    transition: border-color 0.2s, background 0.2s, transform 0.15s; display: block;
+  }
+  .card:hover { border-color: #5EC4B6; background: #1a1c24; transform: translateY(-2px); }
+  .card .client-name { font-size: 1.05rem; font-weight: 600; color: #f2efe9; margin-bottom: 0.35rem; }
+  .card .doc-type { font-size: 0.8rem; color: #8a8780; display: flex; align-items: center; gap: 0.4rem; }
+  .card .doc-type .badge {
+    display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px;
+    font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .badge-sow { background: rgba(94, 196, 182, 0.15); color: #5EC4B6; }
+  .badge-assessment { background: rgba(168, 139, 255, 0.15); color: #a88bff; }
+  .badge-proposal { background: rgba(255, 179, 71, 0.15); color: #ffb347; }
+  .empty-state {
+    background: #16181f; border: 1px dashed #2a2c34; border-radius: 10px;
+    padding: 2.5rem; text-align: center; color: #555; font-size: 0.9rem;
+  }
+  .empty-state code { color: #5EC4B6; font-size: 0.85rem; }
+  footer {
+    max-width: 960px; margin: 0 auto; padding: 2rem;
+    text-align: center; font-size: 0.75rem; color: #444;
+  }
+  footer a { color: #5EC4B6; text-decoration: none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo-mark">II</div>
+    <div>
+      <h1>Intertwine Interactive</h1>
+      <p>AI Deliverables Hub</p>
+    </div>
+  </div>
+</header>
+<div class="divider"><hr></div>
+<main>
+  <div class="section">
+    <h2>Statements of Work</h2>
+    <div class="card-grid">
+      <!-- TEMPLATE: Uncomment & duplicate per client
+      <a class="card" href="/sow/omaha-steaks/">
+        <div class="client-name">Omaha Steaks</div>
+        <div class="doc-type"><span class="badge badge-sow">SOW</span> AI Visibility Strategy</div>
+        <div class="date">March 2026</div>
+      </a>
+      -->
+      <div class="empty-state">
+        No SOWs yet &mdash; drop an <code>index.html</code> into <code>/sow/client-name/</code>
+      </div>
+    </div>
+  </div>
+  <div class="section">
+    <h2>Assessments</h2>
+    <div class="card-grid">
+      <!-- TEMPLATE: Uncomment & duplicate per client
+      <a class="card" href="/assessments/omaha-steaks/">
+        <div class="client-name">Omaha Steaks</div>
+        <div class="doc-type"><span class="badge badge-assessment">Assessment</span> AI Visibility Audit</div>
+        <div class="date">March 2026</div>
+      </a>
+      -->
+      <div class="empty-state">
+        No assessments yet &mdash; drop an <code>index.html</code> into <code>/assessments/client-name/</code>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  &copy; 2026 <a href="https://intertwineinteractive.com">Intertwine Interactive</a> &middot; Powered by <a href="https://conversioninsights.com">Conversion Insights</a>
+</footer>
+</body>
+</html>
